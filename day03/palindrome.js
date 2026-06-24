@@ -1,6 +1,8 @@
+const { reverseString } = require('../utils/helpers');
+
 function isPalindrome(str) {
-  const reversed = str.split('').reverse().join('');
-  return str === reversed;
+  return str === reverseString(str);
 }
 
 console.log(`Is "madam" a palindrome? ${isPalindrome('madam')}`);
+console.log(`Is "hello" a palindrome? ${isPalindrome('hello')}`);
